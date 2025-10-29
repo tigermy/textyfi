@@ -1,0 +1,17 @@
+# Business List Manager - Requirements
+# Python 3.6 or higher required
+
+# Core functionality
+tkinter
+
+# PDF export functionality
+reportlab>=3.6.12
+
+# PNG export functionality
+Pillow>=9.0.0
+
+# Optional: for enhanced UI (if you want to add modern themes)
+# ttkthemes>=3.2.2
+
+# Optional: for future web integration
+# requests>=2.28.0
